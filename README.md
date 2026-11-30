@@ -13,7 +13,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ojhaholic)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ojhaholic/)
-[![Scalechakra](https://instagram.fdel11-2.fna.fbcdn.net/v/t51.82787-19/571851839_17855877768551043_5881014576826280233_n.jpg?_nc_cat=103&ig_cache_key=GD-EFSKDGoyD028-ACnpn0KZj51RbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bXx2UvsHMLcQ7kNvwGsQXD8&_nc_oc=AdrNJXgkhwupPGZAO-eigHNBw3CtmWC4nPboV4BPes5zkb-4qIRYBzPv6yp8tQgtxQSQ7ee3EDlNDW1iAIvL1NiF&_nc_zt=24&_nc_ht=instagram.fdel11-2.fna&_nc_gid=Me7bW0n0GaED7zubNldayg&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVZLr5mBJX_ZHbyA5NyOHr3Za0wylKCd_V9ov4LifswLQ&oe=6B1346EF)](https://www.scalechakra.in)
 
 </div>
 
