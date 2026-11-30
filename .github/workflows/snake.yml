@@ -1,29 +1,32 @@
 
-name: Generate Snake
+name: Generate Pac-Man
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: write
+  push:
+    branches:
+      - main
 
 jobs:
   generate:
+    permissions:
+      contents: write
+
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
-      - name: Generate Cyberpunk Snake
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Ojhaholic
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          games: pacman
+          hide_month_labels: false
 
-      - name: Deploy to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Publish SVG
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
