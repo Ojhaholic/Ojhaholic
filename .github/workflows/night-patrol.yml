@@ -1,5 +1,4 @@
-
-name: Generate Pac-Man
+name: Night Patrol
 
 on:
   schedule:
@@ -13,17 +12,20 @@ jobs:
   generate:
     permissions:
       contents: write
-
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
 
     steps:
-      - name: Generate Pac-Man contribution graph
-        uses: abozanona/pacman-contribution-graph@main
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          github_user_name: Ojhaholic
-          games: pacman
-          hide_month_labels: false
+          node-version: 20
+
+      - name: Generate Night Patrol contribution graph
+        run: node scripts/night-patrol.mjs ${{ github.repository_owner }} dist/night-patrol.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish SVG
         uses: crazy-max/ghaction-github-pages@v3.1.0
